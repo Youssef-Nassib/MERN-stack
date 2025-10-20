@@ -1,0 +1,1 @@
+before you start ==> run npm build in the root of the project
